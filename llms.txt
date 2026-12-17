@@ -1,0 +1,44 @@
+# ERF Engenharia
+
+> Engenharia especializada em PPCI, APPCI (alvará dos bombeiros), laudos técnicos e regularização empresarial em Pelotas/RS e região. Responsável técnico: Roger Fonseca, engenheiro mecânico. A ERF elabora o projeto, protocola e acompanha o processo; o Corpo de Bombeiros Militar do RS analisa, vistoria e emite o alvará.
+
+## Informações da empresa
+- Nome: ERF Engenharia (Eng. Roger Fonseca · Laudos e Projetos)
+- CNPJ: 58.902.439/0001-90
+- Endereço: Av. Imperador Dom Pedro I, 4517, Padre Reus, Pelotas/RS, CEP 96030-350
+- WhatsApp: +55 51 98477-3536
+- Atendimento mediante agendamento, com visita técnica no local
+- Cidades atendidas: Pelotas, Rio Grande, Canguçu, São Lourenço do Sul, Capão do Leão, Morro Redondo, Arroio do Padre, Turuçu, Cerrito, Pedro Osório
+
+## Serviços
+- [Projeto de PPCI em Pelotas](https://www.rogerengenharia.com.br/ppci-pelotas.html): projeto técnico com ART, protocolo e acompanhamento no Corpo de Bombeiros
+- [Alvará e renovação do APPCI](https://www.rogerengenharia.com.br/appci-renovacao-alvara-bombeiros-pelotas.html): alvará dos bombeiros: renovação do APPCI e regularização de alvará vencido
+- [PSPCI e CLCB](https://www.rogerengenharia.com.br/pspci-clcb-pelotas.html): licenciamento simplificado para imóveis de baixa complexidade
+- [Extintores, sinalização e iluminação de emergência](https://www.rogerengenharia.com.br/extintores-sinalizacao-iluminacao-emergencia-pelotas.html): equipamentos instalados e mantidos conforme o projeto
+- [Laudos técnicos com ART](https://www.rogerengenharia.com.br/laudos-tecnicos-pelotas.html): laudos técnicos assinados por engenheiro, com ART no CREA-RS
+- [Regularização empresarial, alvará e habite-se](https://www.rogerengenharia.com.br/regularizacao-empresarial-alvara-habite-se-pelotas.html): parte técnica do alvará de funcionamento, habite-se e documentação
+
+## Cidades atendidas
+- [PPCI e alvará dos bombeiros em Pelotas](https://www.rogerengenharia.com.br/ppci-pelotas.html)
+- [PPCI e alvará dos bombeiros em Rio Grande](https://www.rogerengenharia.com.br/ppci-rio-grande.html)
+- [PPCI e alvará dos bombeiros em Canguçu](https://www.rogerengenharia.com.br/ppci-cangucu.html)
+- [PPCI e alvará dos bombeiros em São Lourenço do Sul](https://www.rogerengenharia.com.br/ppci-sao-lourenco-do-sul.html)
+- [PPCI e alvará dos bombeiros em Capão do Leão](https://www.rogerengenharia.com.br/ppci-capao-do-leao.html)
+- [PPCI e alvará dos bombeiros em Morro Redondo](https://www.rogerengenharia.com.br/ppci-morro-redondo.html)
+- [PPCI e alvará dos bombeiros em Arroio do Padre](https://www.rogerengenharia.com.br/ppci-arroio-do-padre.html)
+- [PPCI e alvará dos bombeiros em Turuçu](https://www.rogerengenharia.com.br/ppci-turucu.html)
+- [PPCI e alvará dos bombeiros em Cerrito](https://www.rogerengenharia.com.br/ppci-cerrito.html)
+- [PPCI e alvará dos bombeiros em Pedro Osório](https://www.rogerengenharia.com.br/ppci-pedro-osorio.html)
+
+## Referências oficiais
+- [Corpo de Bombeiros Militar do RS](https://www.bombeiros.rs.gov.br/)
+- [SOL-CBMRS, Sistema Online de Licenciamento](https://www.solcbm.rs.gov.br)
+- [Lei Complementar 14.376/2013](https://www.bombeiros.rs.gov.br/upload/arquivos/202212/30115130-lec-n-14-376.pdf)
+
+## Observações
+- Conteúdo orientativo; não substitui a análise técnica da edificação.
+- O enquadramento em PPCI, PSPCI ou CLCB depende da área, da ocupação e do risco, e é definido na visita técnica.
+- Valores são informados em orçamento, após a visita técnica.
+
+## Versão completa
+- [llms-full.txt](https://www.rogerengenharia.com.br/llms-full.txt): perguntas e respostas, definições e etapas
