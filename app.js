@@ -1,6 +1,9 @@
+/* conversões: Meta Pixel + dataLayer (GTM) */
+function erfTrack(ev,origem){try{if(window.fbq)fbq('track',ev,{content_name:origem});(window.dataLayer=window.dataLayer||[]).push({event:ev==='Lead'?'formulario_whatsapp':'clique_whatsapp',origem:origem,pagina:location.pathname})}catch(x){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a)erfTrack('Contact','link_whatsapp')},true);
 
 (function(){
-var WA="5551984773536";
+var WA="5553999357349";
 function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
 function $(i){return document.getElementById(i)}
 /* Diagnóstico */
@@ -91,14 +94,14 @@ if(ck){
 var f=$('f');
 if(f)f.addEventListener('submit',function(e){e.preventDefault();
  var m='Olá! Sou '+$('n').value+'. Preciso de: '+$('s').value+'. Local: '+$('c').value+'. Imóvel: '+$('a').value+'.';
- var u=wa(m);$('out').innerHTML='Mensagem pronta. <a href="'+u+'">Abrir no WhatsApp</a>';try{window.location.href=u}catch(x){}});
+ var u=wa(m);$('out').innerHTML='Mensagem pronta. <a href="'+u+'">Abrir no WhatsApp</a>';erfTrack('Lead','formulario_whatsapp');try{window.location.href=u}catch(x){}});
 })();
 
-(function(){var WA='5551984773536';var b=document.getElementById('wab'),c=document.getElementById('chat');if(!b||!c)return;
+(function(){var WA='5553999357349';var b=document.getElementById('wab'),c=document.getElementById('chat');if(!b||!c)return;
 b.addEventListener('click',function(){var o=c.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();
-var m='Olá! Sou '+document.getElementById('cn').value+' (tel. '+document.getElementById('ct').value+'). Preciso de: '+document.getElementById('cm').value+'.';
-var u='https://wa.me/'+WA+'?text='+encodeURIComponent(m);try{window.location.href=u}catch(x){}});})();
+var m='Olá! Sou '+document.getElementById('cn').value+'. Preciso de: '+document.getElementById('cm').value+'.';
+var u='https://wa.me/'+WA+'?text='+encodeURIComponent(m);erfTrack('Lead','formulario_whatsapp');try{window.location.href=u}catch(x){}});})();
 
 (function(){var v=document.querySelector('.bgv'),h=document.getElementById('hero');if(!v||!h)return;
 var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,cn=navigator.connection||{};
